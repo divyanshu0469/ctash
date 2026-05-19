@@ -1,0 +1,9 @@
+.DS_Store
+*.log
+*.test
+coverage.out
+dist/
+bin/
+.gocache/
+.tmp-gocache/
+.tmp-gomodcache/
