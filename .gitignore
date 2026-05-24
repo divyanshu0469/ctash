@@ -7,3 +7,5 @@ bin/
 .gocache/
 .tmp-gocache/
 .tmp-gomodcache/
+site/.next/
+site/node_modules/
